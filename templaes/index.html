@@ -1,0 +1,15 @@
+<html>
+  <body>
+    <form method="post">
+      <input name="question" style="width:400px;">
+      <input type="submit">
+    </form>
+    {% if answer %}
+      <h3>Answer:</h3>
+      <div>{{ answer }}</div>
+    {% endif %}
+    {% if image %}
+      <img src="{{ image }}" alt="Trend">
+    {% endif %}
+  </body>
+</html>
